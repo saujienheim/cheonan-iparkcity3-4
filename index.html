@@ -83,6 +83,8 @@ ul,ol{list-style:none}
 .hero-card h1{font-family:var(--serif);font-weight:900;font-size:clamp(30px,8.6vw,44px);line-height:1.22;letter-spacing:-.035em;color:var(--navy);margin:10px 0 0}
 .hero-card h1 .h1-sub{display:block;font-size:.56em;font-weight:700;letter-spacing:.01em;color:var(--navy2);margin-bottom:2px}
 .hero-card h1 em{font-style:normal;color:var(--gold)}
+.hero-card h1 .h1-line{white-space:nowrap}
+.nowrap{white-space:nowrap}
 .hero-lead{margin:12px 0 0;font-size:16.5px;font-weight:500;line-height:1.62;color:#35465c}
 .hero-lead strong{font-weight:800;color:var(--navy)}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 0}
@@ -104,9 +106,9 @@ ul,ol{list-style:none}
 .stat{background:var(--ivory);border:1px solid var(--line);border-radius:16px;padding:16px 10px 14px;text-align:center}
 .stat strong{display:block;font-size:clamp(26px,7.6vw,34px);font-weight:900;color:var(--navy);letter-spacing:-.03em;line-height:1.15}
 .stat strong small{font-size:.5em;font-weight:800;margin-left:1px}
-.stat span{display:block;margin-top:4px;font-size:13px;font-weight:700;color:var(--muted);line-height:1.45}
+.stat span:not(.nowrap){display:block;margin-top:4px;font-size:13px;font-weight:700;color:var(--muted);line-height:1.45}
 .quicknav{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 4px}
-.quicknav a{display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:var(--navy);background:var(--paper);border:1px solid var(--line2);border-radius:999px;padding:8px 13px;line-height:1.2}
+.quicknav a{display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:var(--navy);background:var(--paper);border:1px solid var(--line2);border-radius:999px;padding:8px 13px;line-height:1.2;white-space:nowrap}
 .quicknav a:active{background:var(--ivory)}
 
 /* ---------- sections ---------- */
@@ -154,7 +156,7 @@ ul,ol{list-style:none}
 .cmp-row .k{color:var(--muted);font-weight:800;font-size:12.5px;letter-spacing:-.01em;padding-top:1px}
 .cmp-row .v{font-weight:600;color:var(--ink);min-width:0;overflow-wrap:anywhere}
 .cmp-row .v b{display:block;font-weight:900;color:var(--navy);font-size:14.5px;letter-spacing:-.02em}
-.cmp-row .v span{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:1px}
+.cmp-row .v span:not(.nowrap){display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:1px}
 .cmp-row.hi .v b{color:var(--gold)}
 
 /* ---------- location cards / premium ---------- */
@@ -168,14 +170,14 @@ ul,ol{list-style:none}
 .prem .no{flex:none;font-family:var(--serif);font-size:21px;font-weight:800;color:var(--gold);line-height:1.2;min-width:30px}
 .prem h3{font-size:16px;font-weight:800;color:var(--navy);letter-spacing:-.01em;line-height:1.4;margin-bottom:2px}
 .prem p{font-size:14px;line-height:1.6;color:#465a71}
-.prem h3 span{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--gold);vertical-align:2px}
+.prem h3 span:not(.nowrap){display:inline-block;margin-left:6px;font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--gold);vertical-align:2px}
 
 /* ---------- type legend ---------- */
 .tleg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tleg li{display:inline-flex;align-items:center;gap:6px;font-size:12.8px;font-weight:700;color:var(--navy);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 10px;line-height:1.3}
 .tleg i{display:inline-block;width:10px;height:10px;border-radius:3px;flex:none}
 .t-a{background:#8fc3e0}.t-b{background:#3f8fd0}.t-c{background:#e8c45a}.t-d{background:#e89a54}.t-e{background:#e07a9a}
-.tleg-sep{width:100%;font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.08em;margin-top:4px}
+.tleg-sep{width:100%;font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.08em;margin-top:4px;white-space:nowrap}
 
 /* ---------- photo grid ---------- */
 .photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -204,7 +206,7 @@ ul,ol{list-style:none}
 .iso-cap{display:block;text-align:center;font-size:12.5px;font-weight:700;color:var(--muted);margin-top:6px}
 .specs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .spec{background:var(--ivory);border-radius:12px;padding:11px 12px}
-.spec span{display:block;font-size:12px;font-weight:700;color:var(--muted);line-height:1.4}
+.spec span:not(.nowrap){display:block;font-size:12px;font-weight:700;color:var(--muted);line-height:1.4}
 .spec strong{display:block;margin-top:2px;font-size:15.5px;font-weight:800;color:var(--navy);line-height:1.4;letter-spacing:-.01em}
 .spec strong small{font-size:.78em;font-weight:700;color:var(--muted)}
 .spec.wide{grid-column:1/-1}
@@ -216,7 +218,7 @@ ul,ol{list-style:none}
 .price-sum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
 .price-sum div{background:var(--navy);color:#fff;border-radius:14px;padding:13px 12px}
 .price-sum div:last-child{background:var(--navy2)}
-.price-sum span{display:block;font-size:12px;font-weight:700;color:#b9c9de;letter-spacing:.04em}
+.price-sum span:not(.nowrap){display:block;font-size:12px;font-weight:700;color:#b9c9de;letter-spacing:.04em}
 .price-sum strong{display:block;margin-top:2px;font-size:15.5px;font-weight:800;line-height:1.42;letter-spacing:-.02em}
 .price-list{display:grid;gap:8px}
 .price-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 14px;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:baseline}
@@ -227,7 +229,7 @@ ul,ol{list-style:none}
 .price2 div:last-child{background:var(--gold3)}
 .price2 em{display:block;font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--gold)}
 .price2 strong{display:block;font-size:16.5px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1.42}
-.price2 span{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+.price2 span:not(.nowrap){display:block;font-size:12px;font-weight:700;color:var(--muted)}
 .psub{grid-column:1/-1;font-size:12.8px;color:var(--muted);font-weight:600;margin-top:2px}
 .pay-block{margin-top:10px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}
 .pay-block h4{font-family:var(--serif);font-size:18px;font-weight:800;color:var(--navy);letter-spacing:-.02em;margin-bottom:8px;display:flex;align-items:baseline;gap:8px}
@@ -235,7 +237,7 @@ ul,ol{list-style:none}
 .pay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .pay{background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:11px 6px;text-align:center}
 .pay strong{display:block;font-size:22px;font-weight:900;color:var(--navy);line-height:1.15;letter-spacing:-.02em}
-.pay span{display:block;margin-top:3px;font-size:12.3px;font-weight:700;color:var(--muted);line-height:1.4}
+.pay span:not(.nowrap){display:block;margin-top:3px;font-size:12.3px;font-weight:700;color:var(--muted);line-height:1.4}
 .pay-note{margin-top:9px;font-size:13.2px;line-height:1.62;color:#44556c}
 .pay-note b{color:var(--navy);font-weight:800}
 .callout{margin-top:14px;background:var(--gold3);border:1px solid var(--gold2);border-radius:16px;padding:15px 15px 13px}
@@ -249,7 +251,7 @@ ul,ol{list-style:none}
 .timeline li:last-child{border-bottom:0}
 .timeline time{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:-.04em;white-space:nowrap}
 .timeline strong{display:block;font-size:15.5px;font-weight:800;color:var(--navy);line-height:1.45}
-.timeline span{display:block;font-size:12.8px;color:var(--muted);line-height:1.45}
+.timeline span:not(.nowrap){display:block;font-size:12.8px;color:var(--muted);line-height:1.45}
 .timeline li.done strong{color:#5a6b80}
 .timeline li.now{background:var(--gold3);margin:0 -14px;padding-left:14px;padding-right:14px}
 .timeline li.now strong{color:var(--navy)}
@@ -258,7 +260,7 @@ ul,ol{list-style:none}
 /* ---------- visit ---------- */
 .addr-grid{display:grid;gap:9px;margin-top:14px}
 .addr{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:15px 16px}
-.addr span{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--gold);margin-bottom:4px}
+.addr span:not(.nowrap){display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--gold);margin-bottom:4px}
 .addr strong{display:block;font-size:18px;font-weight:800;color:var(--navy);line-height:1.5;letter-spacing:-.02em}
 .addr small{display:block;margin-top:3px;font-size:13px;color:var(--muted);line-height:1.5}
 .cta-band{margin-top:18px;background:var(--navy);border-radius:20px;padding:24px 18px 22px;text-align:center}
@@ -343,7 +345,7 @@ ul,ol{list-style:none}
 <header class="site-head">
   <div class="head-in">
     <a class="brand" href="#top" aria-label="천안 아이파크 시티 3·4단지">
-      <strong>천안 아이파크 시티 3·4단지</strong>
+      <strong>천안 아이파크 시티 <span class="nowrap">3·4단지</span></strong>
       <small>CHEONAN IPARK CITY 3 · 4</small>
     </a>
     <span class="head-tag">분양안내</span>
@@ -360,8 +362,8 @@ ul,ol{list-style:none}
     </div>
     <div class="wrap hero-card">
       <p class="eyebrow">Cheonan I'Park City Complex 3 &amp; 4</p>
-      <h1 id="heroTitle"><span class="h1-sub">6,010세대 브랜드타운 완성</span>천안 아이파크 시티 <em>3·4단지</em></h1>
-      <p class="hero-lead">성성호수공원 생활권 · 부성역(예정) 도보 3분<br><strong>3단지 896세대 · 4단지 818세대</strong> · 총 1,714세대</p>
+      <h1 id="heroTitle"><span class="h1-sub">6,010세대 브랜드타운 완성</span><span class="h1-line">천안 아이파크 시티</span><br><span class="h1-line"><em>3·4단지</em></span></h1>
+      <p class="hero-lead">성성호수공원 생활권 · 부성역(예정) 도보 3분<br><strong><span class="nowrap">3단지</span> 896세대 · <span class="nowrap">4단지</span> 818세대</strong> · 총 1,714세대</p>
       <ul class="chips">
         <li>일반분양 1,628세대</li>
         <li>전용 84·102·116㎡</li>
@@ -375,7 +377,7 @@ ul,ol{list-style:none}
   <div class="wrap">
     <div class="stats" role="list" aria-label="단지 핵심 정보">
       <div class="stat" role="listitem"><strong class="num">6,010<small>세대</small></strong><span>아이파크 시티 브랜드타운</span></div>
-      <div class="stat" role="listitem"><strong class="num">896·818<small>세대</small></strong><span>3단지 · 4단지</span></div>
+      <div class="stat" role="listitem"><strong class="num">896·818<small>세대</small></strong><span><span class="nowrap">3단지</span> · <span class="nowrap">4단지</span></span></div>
       <div class="stat" role="listitem"><strong class="num">2029.06</strong><span>입주 예정</span></div>
       <div class="stat" role="listitem"><strong class="num">250<small>m</small></strong><span>부성역(예정) 도보 3분</span></div>
     </div>
@@ -394,29 +396,29 @@ ul,ol{list-style:none}
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Overview · Compare</p>
-        <h2 id="compareTitle">천안 아이파크 시티 3·4단지<br>사업개요와 단지 비교</h2>
-        <p class="lead">충청남도 천안시 서북구 부대동 394-2(3단지)·384-20(4단지)에 들어서는 15개동·1,714세대 대단지입니다. 이번 3·4단지 공급으로 총 6,010세대 아이파크 시티 브랜드타운이 완성됩니다.</p>
+        <h2 id="compareTitle">천안 아이파크 시티 <span class="nowrap">3·4단지</span><br>사업개요와 단지 비교</h2>
+        <p class="lead">충청남도 천안시 서북구 부대동 394-2(<span class="nowrap">3단지</span>)·384-20(<span class="nowrap">4단지</span>)에 들어서는 15개동·1,714세대 대단지입니다. 이번 <span class="nowrap">3·4단지</span> 공급으로 총 6,010세대 아이파크 시티 브랜드타운이 완성됩니다.</p>
       </div>
 
       <dl class="info">
-        <div class="row"><dt>사업명</dt><dd>천안 아이파크 시티 3단지 · 4단지</dd></div>
-        <div class="row"><dt>위치</dt><dd>충청남도 천안시 서북구 부대동 394-2(3단지) · 384-20(4단지) 일원</dd></div>
-        <div class="row"><dt>규모</dt><dd>3단지 지하 3층~지상 20~35층 7개동 896세대<br>4단지 지하 2층~지상 22~33층 8개동 818세대</dd></div>
-        <div class="row"><dt>세대수</dt><dd><b>총 1,714세대</b> 중 일반분양 <b>1,628세대</b><br>(3단지 851세대 · 4단지 777세대 / 특별공급 포함)</dd></div>
+        <div class="row"><dt>사업명</dt><dd>천안 아이파크 시티 <span class="nowrap">3단지</span> · <span class="nowrap">4단지</span></dd></div>
+        <div class="row"><dt>위치</dt><dd>충청남도 천안시 서북구 부대동 394-2(<span class="nowrap">3단지</span>) · 384-20(<span class="nowrap">4단지</span>) 일원</dd></div>
+        <div class="row"><dt>규모</dt><dd><span class="nowrap">3단지</span> 지하 3층~지상 20~35층 7개동 896세대<br><span class="nowrap">4단지</span> 지하 2층~지상 22~33층 8개동 818세대</dd></div>
+        <div class="row"><dt>세대수</dt><dd><b>총 1,714세대</b> 중 일반분양 <b>1,628세대</b><br>(<span class="nowrap">3단지</span> 851세대 · <span class="nowrap">4단지</span> 777세대 / 특별공급 포함)</dd></div>
         <div class="row"><dt>주택형</dt><dd>전용 84㎡A·B · 102㎡A·B · 116㎡ (5개 타입)</dd></div>
         <div class="row"><dt>주차</dt><dd>세대당 약 1.55~1.57대 (지하주차장 + 지상 근생)</dd></div>
-        <div class="row"><dt>시행·시공</dt><dd>3단지 아이파크현대산업개발(시행·시공)<br>4단지 (주)하나자산신탁(시행) · 아이파크현대산업개발(시공)</dd></div>
+        <div class="row"><dt>시행·시공</dt><dd><span class="nowrap">3단지</span> 아이파크현대산업개발(시행·시공)<br><span class="nowrap">4단지</span> (주)하나자산신탁(시행) · 아이파크현대산업개발(시공)</dd></div>
         <div class="row"><dt>입주예정</dt><dd>2029년 6월 예정</dd></div>
-        <div class="row"><dt>견본주택</dt><dd>충청남도 아산시 배방읍 장재리 1714 (3·4단지 통합)</dd></div>
+        <div class="row"><dt>견본주택</dt><dd>충청남도 아산시 배방읍 장재리 1714 (<span class="nowrap">3·4단지</span> 통합)</dd></div>
       </dl>
-      <p class="note">※ 자료 출처: 청약홈 입주자모집공고(2026.09.04, 3단지 2026000422 · 4단지 2026000426), 공식 홈페이지, HDC홀딩스 보도자료(2026.09.11).</p>
+      <p class="note">※ 자료 출처: 청약홈 <span class="nowrap">입주자모집공고</span>(2026.09.04, <span class="nowrap">3단지</span> 2026000422 · <span class="nowrap">4단지</span> 2026000426), 공식 홈페이지, HDC홀딩스 보도자료(2026.09.11).</p>
 
-      <h3 class="sub-h3">3단지 vs 4단지 비교표</h3>
+      <h3 class="sub-h3"><span class="nowrap">3단지</span> vs <span class="nowrap">4단지</span> 비교표</h3>
       <div class="cmp" role="table" aria-label="3단지 4단지 비교">
         <div class="cmp-row head" role="row">
           <span class="k" role="columnheader">구분</span>
-          <span class="c3" role="columnheader">3단지</span>
-          <span class="c4" role="columnheader">4단지</span>
+          <span class="c3" role="columnheader"><span class="nowrap">3단지</span></span>
+          <span class="c4" role="columnheader"><span class="nowrap">4단지</span></span>
         </div>
         <div class="cmp-row" role="row"><span class="k">위치</span><span class="v">부대동 394-2</span><span class="v">부대동 384-20</span></div>
         <div class="cmp-row" role="row"><span class="k">동·층</span><span class="v">7개동<b>지하 3층~지상 20~35층</b></span><span class="v">8개동<b>지하 2층~지상 22~33층</b></span></div>
@@ -430,7 +432,7 @@ ul,ol{list-style:none}
         <div class="cmp-row" role="row"><span class="k">특화</span><span class="v">스카이라운지<br>스포츠존·도서관</span><span class="v">스카이라운지<br>파티형 게스트하우스</span></div>
         <div class="cmp-row" role="row"><span class="k">입주</span><span class="v">2029년 6월 예정</span><span class="v">2029년 6월 예정</span></div>
       </div>
-      <p class="note">※ 계약 조건은 입주자모집공고 기준이며, 현재는 양 단지 모두 선착순 동·호 지정 계약이 진행 중입니다. 3단지 무이자 대출 등 현재 적용 조건은 2026년 12월 현장 안내 기준으로 변경될 수 있으니 계약 전 대표번호로 확인하시기 바랍니다.</p>
+      <p class="note">※ 계약 조건은 <span class="nowrap">입주자모집공고</span> 기준이며, 현재는 양 단지 모두 선착순 동·호 지정 계약이 진행 중입니다. <span class="nowrap">3단지</span> 무이자 대출 등 현재 적용 조건은 2026년 12월 현장 안내 기준으로 변경될 수 있으니 계약 전 대표번호로 확인하시기 바랍니다.</p>
     </div>
   </section>
 
@@ -496,12 +498,12 @@ ul,ol{list-style:none}
       <div class="sec-head">
         <p class="eyebrow">Price · Plan</p>
         <h2 id="priceTitle">타입별 분양가 &amp; 평면도</h2>
-        <p class="lead">입주자모집공고(2026.09.04) 공급금액 기준입니다. 가격은 2층 최저 ~ 20층 이상 최고 범위이며, 층·동·호에 따라 달라집니다. 발코니 확장비와 유상옵션은 별도입니다.</p>
+        <p class="lead"><span class="nowrap">입주자모집공고</span>(2026.09.04) 공급금액 기준입니다. 가격은 2층 최저 ~ 20층 이상 최고 범위이며, 층·동·호에 따라 달라집니다. 발코니 확장비와 유상옵션은 별도입니다.</p>
       </div>
 
       <div class="price-sum">
-        <div><span>3단지 분양가</span><strong>5억 2,730만 ~<br>8억 800만원</strong></div>
-        <div><span>4단지 분양가</span><strong>5억 2,640만 ~<br>8억 690만원</strong></div>
+        <div><span><span class="nowrap">3단지</span> 분양가</span><strong>5억 2,730만 ~<br>8억 800만원</strong></div>
+        <div><span><span class="nowrap">4단지</span> 분양가</span><strong>5억 2,640만 ~<br>8억 690만원</strong></div>
       </div>
 
       <div class="tabs" role="tablist" aria-label="주택형 선택">
@@ -520,11 +522,11 @@ ul,ol{list-style:none}
         </button>
         <div class="specs">
           <div class="spec"><span>전용면적</span><strong>84.8786㎡</strong></div>
-          <div class="spec"><span>공급면적 (3단지 / 4단지)</span><strong>112.8886 <small>/ 112.7105㎡</small></strong></div>
-          <div class="spec"><span>계약면적 (3단지 / 4단지)</span><strong>172.8745 <small>/ 173.8632㎡</small></strong></div>
-          <div class="spec"><span>세대수 (3단지 / 4단지)</span><strong>329 <small>/ 293세대</small></strong></div>
-          <div class="spec wide price b3"><span>3단지 분양가</span><strong>5억 4,090만 ~ 5억 9,040만원</strong></div>
-          <div class="spec wide price b4"><span>4단지 분양가</span><strong>5억 4,000만 ~ 5억 8,930만원</strong></div>
+          <div class="spec"><span>공급면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>112.8886 <small>/ 112.7105㎡</small></strong></div>
+          <div class="spec"><span>계약면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>172.8745 <small>/ 173.8632㎡</small></strong></div>
+          <div class="spec"><span>세대수 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>329 <small>/ 293세대</small></strong></div>
+          <div class="spec wide price b3"><span><span class="nowrap">3단지</span> 분양가</span><strong>5억 4,090만 ~ 5억 9,040만원</strong></div>
+          <div class="spec wide price b4"><span><span class="nowrap">4단지</span> 분양가</span><strong>5억 4,000만 ~ 5억 8,930만원</strong></div>
           <div class="spec wide"><span>발코니 확장비 (VAT 포함 · 별도)</span><strong>1,400만원</strong></div>
         </div>
         <button class="iso-btn zoom" type="button" data-full="assets/iso_84a.webp" data-cap="84A 타입 입체 평면" aria-label="84A 타입 입체 평면 크게 보기">
@@ -542,11 +544,11 @@ ul,ol{list-style:none}
         </button>
         <div class="specs">
           <div class="spec"><span>전용면적</span><strong>84.9323㎡</strong></div>
-          <div class="spec"><span>공급면적 (3단지 / 4단지)</span><strong>113.9684 <small>/ 113.7902㎡</small></strong></div>
-          <div class="spec"><span>계약면적 (3단지 / 4단지)</span><strong>173.9921 <small>/ 174.9816㎡</small></strong></div>
-          <div class="spec"><span>세대수 (3단지 / 4단지)</span><strong>172 <small>/ 172세대</small></strong></div>
-          <div class="spec wide price b3"><span>3단지 분양가</span><strong>5억 2,730만 ~ 5억 7,550만원</strong></div>
-          <div class="spec wide price b4"><span>4단지 분양가</span><strong>5억 2,640만 ~ 5억 7,460만원</strong></div>
+          <div class="spec"><span>공급면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>113.9684 <small>/ 113.7902㎡</small></strong></div>
+          <div class="spec"><span>계약면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>173.9921 <small>/ 174.9816㎡</small></strong></div>
+          <div class="spec"><span>세대수 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>172 <small>/ 172세대</small></strong></div>
+          <div class="spec wide price b3"><span><span class="nowrap">3단지</span> 분양가</span><strong>5억 2,730만 ~ 5억 7,550만원</strong></div>
+          <div class="spec wide price b4"><span><span class="nowrap">4단지</span> 분양가</span><strong>5억 2,640만 ~ 5억 7,460만원</strong></div>
           <div class="spec wide"><span>발코니 확장비 (VAT 포함 · 별도)</span><strong>1,400만원</strong></div>
         </div>
         <button class="iso-btn zoom" type="button" data-full="assets/iso_84b.webp" data-cap="84B 타입 입체 평면" aria-label="84B 타입 입체 평면 크게 보기">
@@ -564,11 +566,11 @@ ul,ol{list-style:none}
         </button>
         <div class="specs">
           <div class="spec"><span>전용면적</span><strong>102.8880㎡</strong></div>
-          <div class="spec"><span>공급면적 (3단지 / 4단지)</span><strong>136.2494 <small>/ 136.0335㎡</small></strong></div>
-          <div class="spec"><span>계약면적 (3단지 / 4단지)</span><strong>208.9630 <small>/ 210.1615㎡</small></strong></div>
-          <div class="spec"><span>세대수 (3단지 / 4단지)</span><strong>230 <small>/ 188세대</small></strong></div>
-          <div class="spec wide price b3"><span>3단지 분양가</span><strong>6억 4,520만 ~ 7억 420만원</strong></div>
-          <div class="spec wide price b4"><span>4단지 분양가</span><strong>6억 4,420만 ~ 7억 310만원</strong></div>
+          <div class="spec"><span>공급면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>136.2494 <small>/ 136.0335㎡</small></strong></div>
+          <div class="spec"><span>계약면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>208.9630 <small>/ 210.1615㎡</small></strong></div>
+          <div class="spec"><span>세대수 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>230 <small>/ 188세대</small></strong></div>
+          <div class="spec wide price b3"><span><span class="nowrap">3단지</span> 분양가</span><strong>6억 4,520만 ~ 7억 420만원</strong></div>
+          <div class="spec wide price b4"><span><span class="nowrap">4단지</span> 분양가</span><strong>6억 4,420만 ~ 7억 310만원</strong></div>
           <div class="spec wide"><span>발코니 확장비 (VAT 포함 · 별도)</span><strong>1,700만원</strong></div>
         </div>
         <button class="iso-btn zoom" type="button" data-full="assets/iso_102a.webp" data-cap="102A 타입 입체 평면" aria-label="102A 타입 입체 평면 크게 보기">
@@ -586,11 +588,11 @@ ul,ol{list-style:none}
         </button>
         <div class="specs">
           <div class="spec"><span>전용면적</span><strong>102.7602㎡</strong></div>
-          <div class="spec"><span>공급면적 (3단지 / 4단지)</span><strong>138.7526 <small>/ 138.5370㎡</small></strong></div>
-          <div class="spec"><span>계약면적 (3단지 / 4단지)</span><strong>211.3758 <small>/ 212.5729㎡</small></strong></div>
-          <div class="spec"><span>세대수 (3단지 / 4단지)</span><strong>19 <small>/ 28세대</small></strong></div>
-          <div class="spec wide price b3"><span>3단지 분양가</span><strong>6억 3,310만 ~ 6억 9,100만원</strong></div>
-          <div class="spec wide price b4"><span>4단지 분양가</span><strong>6억 3,230만 ~ 6억 9,010만원</strong></div>
+          <div class="spec"><span>공급면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>138.7526 <small>/ 138.5370㎡</small></strong></div>
+          <div class="spec"><span>계약면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>211.3758 <small>/ 212.5729㎡</small></strong></div>
+          <div class="spec"><span>세대수 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>19 <small>/ 28세대</small></strong></div>
+          <div class="spec wide price b3"><span><span class="nowrap">3단지</span> 분양가</span><strong>6억 3,310만 ~ 6억 9,100만원</strong></div>
+          <div class="spec wide price b4"><span><span class="nowrap">4단지</span> 분양가</span><strong>6억 3,230만 ~ 6억 9,010만원</strong></div>
           <div class="spec wide"><span>발코니 확장비 (VAT 포함 · 별도)</span><strong>1,700만원</strong></div>
         </div>
         <button class="iso-btn zoom" type="button" data-full="assets/iso_102b.webp" data-cap="102B 타입 입체 평면" aria-label="102B 타입 입체 평면 크게 보기">
@@ -608,11 +610,11 @@ ul,ol{list-style:none}
         </button>
         <div class="specs">
           <div class="spec"><span>전용면적</span><strong>116.8234㎡</strong></div>
-          <div class="spec"><span>공급면적 (3단지 / 4단지)</span><strong>155.6499 <small>/ 155.4048㎡</small></strong></div>
-          <div class="spec"><span>계약면적 (3단지 / 4단지)</span><strong>238.2120 <small>/ 239.5730㎡</small></strong></div>
-          <div class="spec"><span>세대수 (3단지 / 4단지)</span><strong>101 <small>/ 96세대</small></strong></div>
-          <div class="spec wide price b3"><span>3단지 분양가</span><strong>7억 4,030만 ~ 8억 800만원</strong></div>
-          <div class="spec wide price b4"><span>4단지 분양가</span><strong>7억 3,930만 ~ 8억 690만원</strong></div>
+          <div class="spec"><span>공급면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>155.6499 <small>/ 155.4048㎡</small></strong></div>
+          <div class="spec"><span>계약면적 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>238.2120 <small>/ 239.5730㎡</small></strong></div>
+          <div class="spec"><span>세대수 (<span class="nowrap">3단지</span> / <span class="nowrap">4단지</span>)</span><strong>101 <small>/ 96세대</small></strong></div>
+          <div class="spec wide price b3"><span><span class="nowrap">3단지</span> 분양가</span><strong>7억 4,030만 ~ 8억 800만원</strong></div>
+          <div class="spec wide price b4"><span><span class="nowrap">4단지</span> 분양가</span><strong>7억 3,930만 ~ 8억 690만원</strong></div>
           <div class="spec wide"><span>발코니 확장비 (VAT 포함 · 별도)</span><strong>2,000만원</strong></div>
         </div>
         <button class="iso-btn zoom" type="button" data-full="assets/iso_116.webp" data-cap="116 타입 입체 평면" aria-label="116 타입 입체 평면 크게 보기">
@@ -622,57 +624,57 @@ ul,ol{list-style:none}
         <span class="iso-cap">▲ 116 타입 입체 평면 (탭하면 크게 볼 수 있습니다)</span>
       </div>
 
-      <p class="note">※ 평면도·면적·세대수·분양가는 청약홈 입주자모집공고(2026.09.04) 및 공식 홈페이지 기준입니다. 평면도 탭 시 확대 보기에서 좌우·상하로 움직여 볼 수 있습니다. 102㎡·116㎡는 부가가치세 포함, 84㎡는 부가가치세 비적용(면세) 금액입니다.</p>
+      <p class="note">※ 평면도·면적·세대수·분양가는 청약홈 <span class="nowrap">입주자모집공고</span>(2026.09.04) 및 공식 홈페이지 기준입니다. 평면도 탭 시 확대 보기에서 좌우·상하로 움직여 볼 수 있습니다. 102㎡·116㎡는 부가가치세 포함, 84㎡는 부가가치세 비적용(면세) 금액입니다.</p>
 
       <h3 class="sub-h3">타입별 분양가 한눈에</h3>
       <div class="price-list">
         <div class="price-card">
-          <span class="ptype">84A</span><span class="pcount">전용 84.8786㎡ · 3단지 329 / 4단지 293세대</span>
+          <span class="ptype">84A</span><span class="pcount">전용 84.8786㎡ · <span class="nowrap">3단지</span> 329 / <span class="nowrap">4단지</span> 293세대</span>
           <div class="price2">
-            <div><em>3단지</em><strong>5억 4,090만 ~ 5억 9,040만원</strong></div>
-            <div><em>4단지</em><strong>5억 4,000만 ~ 5억 8,930만원</strong></div>
+            <div><em><span class="nowrap">3단지</span></em><strong>5억 4,090만 ~ 5억 9,040만원</strong></div>
+            <div><em><span class="nowrap">4단지</span></em><strong>5억 4,000만 ~ 5억 8,930만원</strong></div>
           </div>
           <span class="psub">발코니 확장 1,400만원 (VAT 포함, 별도)</span>
         </div>
         <div class="price-card">
-          <span class="ptype">84B</span><span class="pcount">전용 84.9323㎡ · 3단지 172 / 4단지 172세대</span>
+          <span class="ptype">84B</span><span class="pcount">전용 84.9323㎡ · <span class="nowrap">3단지</span> 172 / <span class="nowrap">4단지</span> 172세대</span>
           <div class="price2">
-            <div><em>3단지</em><strong>5억 2,730만 ~ 5억 7,550만원</strong></div>
-            <div><em>4단지</em><strong>5억 2,640만 ~ 5억 7,460만원</strong></div>
+            <div><em><span class="nowrap">3단지</span></em><strong>5억 2,730만 ~ 5억 7,550만원</strong></div>
+            <div><em><span class="nowrap">4단지</span></em><strong>5억 2,640만 ~ 5억 7,460만원</strong></div>
           </div>
           <span class="psub">발코니 확장 1,400만원 (VAT 포함, 별도)</span>
         </div>
         <div class="price-card">
-          <span class="ptype">102A</span><span class="pcount">전용 102.8880㎡ · 3단지 230 / 4단지 188세대</span>
+          <span class="ptype">102A</span><span class="pcount">전용 102.8880㎡ · <span class="nowrap">3단지</span> 230 / <span class="nowrap">4단지</span> 188세대</span>
           <div class="price2">
-            <div><em>3단지</em><strong>6억 4,520만 ~ 7억 420만원</strong></div>
-            <div><em>4단지</em><strong>6억 4,420만 ~ 7억 310만원</strong></div>
+            <div><em><span class="nowrap">3단지</span></em><strong>6억 4,520만 ~ 7억 420만원</strong></div>
+            <div><em><span class="nowrap">4단지</span></em><strong>6억 4,420만 ~ 7억 310만원</strong></div>
           </div>
           <span class="psub">발코니 확장 1,700만원 (VAT 포함, 별도)</span>
         </div>
         <div class="price-card">
-          <span class="ptype">102B</span><span class="pcount">전용 102.7602㎡ · 3단지 19 / 4단지 28세대</span>
+          <span class="ptype">102B</span><span class="pcount">전용 102.7602㎡ · <span class="nowrap">3단지</span> 19 / <span class="nowrap">4단지</span> 28세대</span>
           <div class="price2">
-            <div><em>3단지</em><strong>6억 3,310만 ~ 6억 9,100만원</strong></div>
-            <div><em>4단지</em><strong>6억 3,230만 ~ 6억 9,010만원</strong></div>
+            <div><em><span class="nowrap">3단지</span></em><strong>6억 3,310만 ~ 6억 9,100만원</strong></div>
+            <div><em><span class="nowrap">4단지</span></em><strong>6억 3,230만 ~ 6억 9,010만원</strong></div>
           </div>
           <span class="psub">발코니 확장 1,700만원 (VAT 포함, 별도)</span>
         </div>
         <div class="price-card">
-          <span class="ptype">116</span><span class="pcount">전용 116.8234㎡ · 3단지 101 / 4단지 96세대</span>
+          <span class="ptype">116</span><span class="pcount">전용 116.8234㎡ · <span class="nowrap">3단지</span> 101 / <span class="nowrap">4단지</span> 96세대</span>
           <div class="price2">
-            <div><em>3단지</em><strong>7억 4,030만 ~ 8억 800만원</strong></div>
-            <div><em>4단지</em><strong>7억 3,930만 ~ 8억 690만원</strong></div>
+            <div><em><span class="nowrap">3단지</span></em><strong>7억 4,030만 ~ 8억 800만원</strong></div>
+            <div><em><span class="nowrap">4단지</span></em><strong>7억 3,930만 ~ 8억 690만원</strong></div>
           </div>
           <span class="psub">발코니 확장 2,000만원 (VAT 포함, 별도)</span>
         </div>
       </div>
       <p class="note">※ 발코니 확장비는 별도 계약 품목으로 VAT 포함 금액이며, 계약금 10%·잔금 90%(입주지정일)로 납부합니다. 유상옵션은 발코니 확장 계약 세대만 선택할 수 있습니다. 취득세·등기비용·인지세는 별도입니다.</p>
 
-      <h3 class="sub-h3">분양대금 납부 조건 (입주자모집공고 기준)</h3>
+      <h3 class="sub-h3">분양대금 납부 조건 (<span class="nowrap">입주자모집공고</span> 기준)</h3>
 
       <div class="pay-block">
-        <h4>3단지 <small>공고 기준 · 계약금 10%</small></h4>
+        <h4><span class="nowrap">3단지</span> <small>공고 기준 · 계약금 10%</small></h4>
         <div class="pay-grid">
           <div class="pay"><strong>10%</strong><span>계약금</span></div>
           <div class="pay"><strong>60%</strong><span>중도금 · 6회</span></div>
@@ -682,7 +684,7 @@ ul,ol{list-style:none}
       </div>
 
       <div class="pay-block">
-        <h4>4단지 <small>공고 기준 · 계약금 5%</small></h4>
+        <h4><span class="nowrap">4단지</span> <small>공고 기준 · 계약금 5%</small></h4>
         <div class="pay-grid">
           <div class="pay"><strong>5%</strong><span>계약금</span></div>
           <div class="pay"><strong>60%</strong><span>중도금 · 6회</span></div>
@@ -693,24 +695,24 @@ ul,ol{list-style:none}
 
       <div class="callout">
         <h4>현재는 선착순 동·호 지정 계약 중 (2026년 12월 기준)</h4>
-        <p><b>3단지</b> — 계약금 10% 중 5%를 시행사 무이자 대출로 진행해 <b>계약금 5%만 내고 계약</b>. 대출받은 5%는 잔금 납부 시 함께 상환해 잔금 비중이 35%가 됩니다.</p>
-        <p><b>4단지</b> — <b>계약금 5%</b> (계약 시 1,000만원 정액, 잔액 계약 후 1개월 이내).</p>
-        <p class="small">※ 위 조건은 2026년 12월 현장 안내 기준으로, 입주자모집공고의 계약 조건(3단지 계약금 10%·잔금 30%)과 차이가 있을 수 있습니다. 동·호수별 잔여 세대와 최신 조건은 대표번호 1555-1903으로 확인하시기 바랍니다.</p>
+        <p><b><span class="nowrap">3단지</span></b> — 계약금 10% 중 5%를 시행사 무이자 대출로 진행해 <b>계약금 5%만 내고 계약</b>. 대출받은 5%는 잔금 납부 시 함께 상환해 잔금 비중이 35%가 됩니다.</p>
+        <p><b><span class="nowrap">4단지</span></b> — <b>계약금 5%</b> (계약 시 1,000만원 정액, 잔액 계약 후 1개월 이내).</p>
+        <p class="small">※ 위 조건은 2026년 12월 현장 안내 기준으로, <span class="nowrap">입주자모집공고</span>의 계약 조건(<span class="nowrap">3단지</span> 계약금 10%·잔금 30%)과 차이가 있을 수 있습니다. 동·호수별 잔여 세대와 최신 조건은 대표번호 1555-1903으로 확인하시기 바랍니다.</p>
       </div>
 
       <h3 class="sub-h3">중도금 납부 일정 · 분양 일정</h3>
       <ul class="timeline">
-        <li class="done"><time>2026.09.04</time><div><strong>입주자모집공고</strong><span>3단지 2026000422 · 4단지 2026000426</span></div></li>
+        <li class="done"><time>2026.09.04</time><div><strong><span class="nowrap">입주자모집공고</span></strong><span><span class="nowrap">3단지</span> 2026000422 · <span class="nowrap">4단지</span> 2026000426</span></div></li>
         <li class="done"><time>2026.09.14</time><div><strong>특별공급 접수</strong></div></li>
         <li class="done"><time>2026.09.15</time><div><strong>일반공급 1순위</strong></div></li>
         <li class="done"><time>2026.09.16</time><div><strong>일반공급 2순위</strong></div></li>
-        <li class="done"><time>2026.09.22·23</time><div><strong>당첨자 발표</strong><span>3단지 9.22 · 4단지 9.23</span></div></li>
+        <li class="done"><time>2026.09.22·23</time><div><strong>당첨자 발표</strong><span><span class="nowrap">3단지</span> 9.22 · <span class="nowrap">4단지</span> 9.23</span></div></li>
         <li class="done"><time>2026.09.30~10.05</time><div><strong>당첨자 서류접수</strong></div></li>
         <li class="done"><time>2026.10.07~10.09</time><div><strong>정당계약</strong></div></li>
         <li class="now"><time>2026.12 현재</time><div><strong>선착순 동·호 지정 계약 중</strong><span>잔여 세대·조건은 문의 확인</span></div></li>
         <li class="fin"><time>2029.06</time><div><strong>입주 예정</strong><span>정확한 입주일자는 추후 통보</span></div></li>
       </ul>
-      <p class="note">※ 중도금 납부 예정일(3·4단지 공통, 각 10%): 2027.02.10 · 2027.08.09 · 2028.01.10 · 2028.06.08 · 2028.11.08 · 2029.03.08. 중도금 대출은 총 분양대금의 60% 범위에서 사업주체·시공사가 알선한 금융기관을 통해 가능하며, 개인 신용·금융정책에 따라 한도가 달라질 수 있습니다. 전매제한·거주의무·재당첨제한 없음(비규제지역, 분양가상한제 미적용).</p>
+      <p class="note">※ 중도금 납부 예정일(<span class="nowrap">3·4단지</span> 공통, 각 10%): 2027.02.10 · 2027.08.09 · 2028.01.10 · 2028.06.08 · 2028.11.08 · 2029.03.08. 중도금 대출은 총 분양대금의 60% 범위에서 사업주체·시공사가 알선한 금융기관을 통해 가능하며, 개인 신용·금융정책에 따라 한도가 달라질 수 있습니다. 전매제한·거주의무·재당첨제한 없음(비규제지역, 분양가상한제 미적용).</p>
     </div>
   </section>
 
@@ -720,7 +722,7 @@ ul,ol{list-style:none}
       <div class="sec-head">
         <p class="eyebrow">Complex · Community</p>
         <h2 id="complexTitle">단지배치도 &amp; 커뮤니티<br>스카이라운지 특장점</h2>
-        <p class="lead">3단지(301~307동)와 4단지(401~408동)가 나란히 놓인 15개동 1,714세대. 두 단지 모두 최상층부 스카이라운지를 갖추고, 도서관과 스포츠존을 분리한 커뮤니티를 계획했습니다.</p>
+        <p class="lead"><span class="nowrap">3단지</span>(301~307동)와 <span class="nowrap">4단지</span>(401~408동)가 나란히 놓인 15개동 1,714세대. 두 단지 모두 최상층부 스카이라운지를 갖추고, 도서관과 스포츠존을 분리한 커뮤니티를 계획했습니다.</p>
       </div>
 
       <button class="media-btn zoom" type="button" data-full="assets/layout.webp" data-cap="천안 아이파크 시티 3·4단지 단지배치도" data-wide="1" aria-label="단지배치도 크게 보기">
@@ -742,29 +744,29 @@ ul,ol{list-style:none}
         <li><i class="t-d"></i>102B 28</li>
         <li><i class="t-e"></i>116 96</li>
       </ul>
-      <p class="note">※ 위 세대수는 일반분양 기준(특별공급 포함)입니다. 배치도 속 세대수는 임대분양을 포함한 단지 전체 기준(3단지 896세대 · 4단지 818세대)입니다.</p>
+      <p class="note">※ 위 세대수는 일반분양 기준(특별공급 포함)입니다. 배치도 속 세대수는 임대분양을 포함한 단지 전체 기준(<span class="nowrap">3단지</span> 896세대 · <span class="nowrap">4단지</span> 818세대)입니다.</p>
 
       <h3 class="sub-h3">단지 전경 · 문주 · 중앙광장</h3>
       <div class="photo-grid">
         <button class="gphoto wide zoom" type="button" data-group="complex" data-full="assets/bird4.webp" data-cap="4단지 공식 조감도" aria-label="4단지 조감도 크게 보기">
           <img src="assets/bird4.webp" alt="천안 아이파크 시티 4단지 공식 조감도" width="1200" height="615" loading="lazy" decoding="async">
-          <span class="gcap">4단지 조감도</span>
+          <span class="gcap"><span class="nowrap">4단지</span> 조감도</span>
         </button>
         <button class="gphoto zoom" type="button" data-group="complex" data-full="assets/gate3.webp" data-cap="3단지 문주 (IPARK CITY 천안 아이파크 시티 3단지)" aria-label="3단지 문주 크게 보기">
           <img src="assets/gate3.webp" alt="3단지 문주" width="1200" height="398" loading="lazy" decoding="async">
-          <span class="gcap">3단지 문주</span>
+          <span class="gcap"><span class="nowrap">3단지</span> 문주</span>
         </button>
         <button class="gphoto zoom" type="button" data-group="complex" data-full="assets/gate4.webp" data-cap="4단지 문주 (IPARK CITY 천안 아이파크 시티 4단지)" aria-label="4단지 문주 크게 보기">
           <img src="assets/gate4.webp" alt="4단지 문주" width="1200" height="398" loading="lazy" decoding="async">
-          <span class="gcap">4단지 문주</span>
+          <span class="gcap"><span class="nowrap">4단지</span> 문주</span>
         </button>
         <button class="gphoto zoom" type="button" data-group="complex" data-full="assets/garden2.webp" data-cap="3단지 중앙광장" aria-label="3단지 중앙광장 크게 보기">
           <img src="assets/garden2.webp" alt="3단지 중앙광장" width="1200" height="398" loading="lazy" decoding="async">
-          <span class="gcap">3단지 중앙광장</span>
+          <span class="gcap"><span class="nowrap">3단지</span> 중앙광장</span>
         </button>
         <button class="gphoto zoom" type="button" data-group="complex" data-full="assets/garden4.webp" data-cap="4단지 중앙광장" aria-label="4단지 중앙광장 크게 보기">
           <img src="assets/garden4.webp" alt="4단지 중앙광장" width="1200" height="398" loading="lazy" decoding="async">
-          <span class="gcap">4단지 중앙광장</span>
+          <span class="gcap"><span class="nowrap">4단지</span> 중앙광장</span>
         </button>
         <button class="gphoto zoom" type="button" data-group="complex" data-full="assets/garden3.webp" data-cap="포레스트밸리 산책로" aria-label="포레스트밸리 산책로 크게 보기">
           <img src="assets/garden3.webp" alt="포레스트밸리 산책로" width="1200" height="398" loading="lazy" decoding="async">
@@ -778,7 +780,7 @@ ul,ol{list-style:none}
 
       <h3 class="sub-h3">특장점 · 도서관·스포츠존 분리 커뮤니티</h3>
       <ol class="prem-list">
-        <li class="prem"><span class="no">01</span><div><h3>스카이라운지 <span>3·4단지 모두 최상층</span></h3><p>3단지와 4단지 모두 최상층부에 스카이라운지를 마련해 호수와 도심 파노라마 전망을 감상할 수 있습니다. 4단지 스카이라운지에는 파티형 게스트하우스가 함께 조성됩니다.</p></div></li>
+        <li class="prem"><span class="no">01</span><div><h3>스카이라운지 <span><span class="nowrap">3·4단지</span> 모두 최상층</span></h3><p><span class="nowrap">3단지</span>와 <span class="nowrap">4단지</span> 모두 최상층부에 스카이라운지를 마련해 호수와 도심 파노라마 전망을 감상할 수 있습니다. <span class="nowrap">4단지</span> 스카이라운지에는 파티형 게스트하우스가 함께 조성됩니다.</p></div></li>
         <li class="prem"><span class="no">02</span><div><h3>정(靜)·동(動) 분리 조닝</h3><p>중앙광장 녹지 뷰를 바라보는 좌측에는 작은도서관·독서실 등 도서관 존, 우측에는 피트니스·골프연습장·GX·필라테스·사우나를 모은 스포츠존을 배치해 소음 간섭을 줄였습니다.</p></div></li>
         <li class="prem"><span class="no">03</span><div><h3>4Bay 판상형 · 남향 위주 배치</h3><p>채광과 통풍을 극대화한 4Bay 판상형 맞춤 평면 위주로 구성하고, 드레스룸·팬트리 등 수납공간을 강화했습니다.</p></div></li>
         <li class="prem"><span class="no">04</span><div><h3>116㎡ 호텔식 부부욕실</h3><p>116㎡ 타입 안방 부부욕실에 호텔식 카운터형 세면대와 샤워실과 분리된 전용 욕조를 적용했습니다.</p></div></li>
@@ -789,11 +791,11 @@ ul,ol{list-style:none}
       <div class="photo-grid">
         <button class="gphoto wide contain zoom" type="button" data-group="comm" data-full="assets/comm_zone3.webp" data-cap="3단지 커뮤니티 구성도" aria-label="3단지 커뮤니티 구성도 크게 보기">
           <img src="assets/comm_zone3.webp" alt="3단지 커뮤니티 구성도 — 골프연습장, 스크린골프, 락커룸, 사우나, 필라테스룸, GX룸, 라운지, 헬스존, 프라이빗" width="1100" height="930" loading="lazy" decoding="async">
-          <span class="gcap">3단지 커뮤니티 구성도</span>
+          <span class="gcap"><span class="nowrap">3단지</span> 커뮤니티 구성도</span>
         </button>
         <button class="gphoto wide contain zoom" type="button" data-group="comm" data-full="assets/comm_zone4.webp" data-cap="4단지 커뮤니티 구성도" aria-label="4단지 커뮤니티 구성도 크게 보기">
           <img src="assets/comm_zone4.webp" alt="4단지 커뮤니티 구성도 — GX룸, 필라테스룸, 락커룸, 사우나, 스크린골프, 골프연습장, 라운지, 프라이빗" width="1100" height="879" loading="lazy" decoding="async">
-          <span class="gcap">4단지 커뮤니티 구성도</span>
+          <span class="gcap"><span class="nowrap">4단지</span> 커뮤니티 구성도</span>
         </button>
         <button class="gphoto contain zoom" type="button" data-group="comm" data-full="assets/comm_library.webp" data-cap="작은도서관·독서실" aria-label="작은도서관·독서실 크게 보기">
           <img src="assets/comm_library.webp" alt="커뮤니티 작은도서관·독서실" width="900" height="586" loading="lazy" decoding="async">
@@ -814,7 +816,7 @@ ul,ol{list-style:none}
         <li><b>7</b> 작은도서관</li>
         <li><b>8</b> 독서실(남·여)</li>
         <li><b>9</b> 스카이라운지(최상층)</li>
-        <li><b>10</b> 파티형 게스트하우스(4단지)</li>
+        <li><b>10</b> 파티형 게스트하우스(<span class="nowrap">4단지</span>)</li>
       </ul>
       <p class="note">※ 커뮤니티 시설의 구성·운영 방식은 인허가 및 시공 상황에 따라 변경될 수 있으며, 집기류는 제공되지 않습니다.</p>
 
@@ -881,17 +883,17 @@ ul,ol{list-style:none}
         <div class="addr">
           <span>통합 견본주택</span>
           <strong>충청남도 아산시 배방읍<br>장재리 1714</strong>
-          <small>3·4단지 통합 견본주택 · 방문 상담 장소</small>
+          <small><span class="nowrap">3·4단지</span> 통합 견본주택 · 방문 상담 장소</small>
         </div>
         <div class="addr">
-          <span>사업 현장 · 3단지</span>
+          <span>사업 현장 · <span class="nowrap">3단지</span></span>
           <strong>충청남도 천안시 서북구<br>부대동 394-2</strong>
-          <small>3단지 사업 현장 · 301~307동</small>
+          <small><span class="nowrap">3단지</span> 사업 현장 · 301~307동</small>
         </div>
         <div class="addr">
-          <span>사업 현장 · 4단지</span>
+          <span>사업 현장 · <span class="nowrap">4단지</span></span>
           <strong>충청남도 천안시 서북구<br>부대동 384-20</strong>
-          <small>4단지 사업 현장 · 401~408동</small>
+          <small><span class="nowrap">4단지</span> 사업 현장 · 401~408동</small>
         </div>
       </div>
 
@@ -909,12 +911,12 @@ ul,ol{list-style:none}
 
 <footer class="site-foot">
   <div class="wrap">
-    <p class="foot-brand"><small>CHEONAN IPARK CITY 3 · 4</small>천안 아이파크 시티 3·4단지</p>
-    <p>※ 본 페이지는 천안 아이파크 시티 3·4단지 분양 안내를 위해 제작된 정보 정리 페이지입니다. 게재된 조감도·CG·일러스트·사진은 소비자의 이해를 돕기 위한 것으로 실제 시공과 다를 수 있습니다.</p>
-    <p>※ 교통·학교·개발 등 단지 외부 계획사항은 관계기관의 인·허가에 따라 변경·지연·취소될 수 있으며, 시행·시공사와 무관합니다. 면적·분양가·계약 조건·일정은 반드시 입주자모집공고 원문과 분양 관계자를 통해 확인하시기 바랍니다.</p>
-    <p>※ 자료 출처: 청약홈 입주자모집공고(2026.09.04, 3단지 2026000422 · 4단지 2026000426), 천안 아이파크 시티 3·4단지 공식 홈페이지, HDC홀딩스 보도자료(2026.09.11).</p>
+    <p class="foot-brand"><small>CHEONAN IPARK CITY 3 · 4</small>천안 아이파크 시티 <span class="nowrap">3·4단지</span></p>
+    <p>※ 본 페이지는 천안 아이파크 시티 <span class="nowrap">3·4단지</span> 분양 안내를 위해 제작된 정보 정리 페이지입니다. 게재된 조감도·CG·일러스트·사진은 소비자의 이해를 돕기 위한 것으로 실제 시공과 다를 수 있습니다.</p>
+    <p>※ 교통·학교·개발 등 단지 외부 계획사항은 관계기관의 인·허가에 따라 변경·지연·취소될 수 있으며, 시행·시공사와 무관합니다. 면적·분양가·계약 조건·일정은 반드시 <span class="nowrap">입주자모집공고</span> 원문과 분양 관계자를 통해 확인하시기 바랍니다.</p>
+    <p>※ 자료 출처: 청약홈 <span class="nowrap">입주자모집공고</span>(2026.09.04, <span class="nowrap">3단지</span> 2026000422 · <span class="nowrap">4단지</span> 2026000426), 천안 아이파크 시티 <span class="nowrap">3·4단지</span> 공식 홈페이지, HDC홀딩스 보도자료(2026.09.11).</p>
     <p class="foot-tel">분양문의 <strong>1555-1903</strong></p>
-    <p class="foot-copy">© 2026 천안 아이파크 시티 3·4단지 분양안내</p>
+    <p class="foot-copy">© 2026 천안 아이파크 시티 <span class="nowrap">3·4단지</span> 분양안내</p>
   </div>
 </footer>
 
