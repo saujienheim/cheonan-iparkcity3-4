@@ -573,6 +573,16 @@
     else if (!botModal.hidden) closeBot();
   });
 
+  /* 페이지 본문·하단 고정 바의 [data-hv-open-visit] 버튼 → AI 상담창 없이 방문예약 모달 직결 */
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var trigger = t.closest("[data-hv-open-visit]");
+    if (!trigger || root.contains(trigger)) return;
+    e.preventDefault();
+    openVisit();
+  });
+
   /* 페이지의 방문예약 링크(https://naver.me/GsB1LW3T)는 방문예약 모달로 연결 (위젯 내부 링크는 예외) */
   document.addEventListener("click", function (e) {
     var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
@@ -592,7 +602,7 @@
   var currentStep = 1;
   var lastCopyStr = "";
   var submitting = false;
-  var FORM_ENDPOINT = "https://formsubmit.co/ajax/sinhwa9865@naver.com";
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/sh1986@naver.com";
   var FORM_SUBJECT = "[천안 아이파크 시티 3·4단지] 새 방문예약 접수";
   var COMPLEX_NAME = "천안 아이파크 시티 3·4단지";
   var ICON_CHECK = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11"/></svg>';
