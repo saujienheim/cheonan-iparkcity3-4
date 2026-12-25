@@ -315,6 +315,7 @@ body.hv-lock{overflow:hidden}
   transition:opacity .15s ease,transform .1s ease,box-shadow .15s ease;
 }
 .hv-vm-primary:active:not(:disabled){transform:translateY(1px)}
+.hv-vm-primary.is-loading{opacity:.72;cursor:progress}
 .hv-vm-primary:disabled{background:#ebe5da;border-color:var(--hv-line-2);color:#a3acb9;box-shadow:none;cursor:not-allowed}
 
 /* 2단계: 선택 일시 슬림 요약 바 */
@@ -331,6 +332,9 @@ body.hv-lock{overflow:hidden}
   background:#fff;color:var(--hv-navy);font-family:var(--sans);font-size:12.5px;font-weight:800;cursor:pointer;
 }
 .hv-pickbar-change:hover{background:var(--hv-navy);color:var(--hv-gold-2)}
+
+/* 허니팟(숨김 스팸 방지 필드) */
+.hv-hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 
 /* 언더라인 미니멀 입력칸 */
 .hv-ul-field{margin-top:16px;padding:0 2px}
@@ -383,10 +387,24 @@ body.hv-lock{overflow:hidden}
 .hv-summary span{color:var(--hv-muted);flex:0 0 auto}
 .hv-summary b{color:var(--hv-navy);text-align:right;font-weight:800}
 .hv-done-go{
-  display:flex;align-items:center;justify-content:center;height:54px;margin-top:14px;border-radius:16px;
+  display:flex;align-items:center;justify-content:center;gap:7px;height:54px;margin-top:14px;border-radius:16px;
   background:linear-gradient(135deg,#d2b276,#a9824a);color:#122540;font-size:16px;font-weight:800;
   letter-spacing:-.01em;text-decoration:none;box-shadow:0 8px 20px rgba(169,130,74,.32);
 }
+.hv-done-go svg{width:18px;height:18px;flex:0 0 auto}
+.hv-done-copy{
+  display:flex;align-items:center;justify-content:center;gap:7px;width:100%;height:48px;margin-top:8px;border-radius:16px;
+  border:1px solid var(--hv-navy);background:#fff;color:var(--hv-navy);font-family:var(--sans);font-size:15px;font-weight:800;
+  letter-spacing:-.01em;cursor:pointer;
+}
+.hv-done-copy:hover{background:var(--hv-gold-soft);border-color:var(--hv-gold)}
+.hv-done-close{
+  display:flex;align-items:center;justify-content:center;width:100%;height:48px;margin-top:8px;border-radius:16px;
+  border:1px solid var(--hv-line-2);background:#fff;color:var(--hv-navy);font-family:var(--sans);font-size:15px;font-weight:800;
+  letter-spacing:-.01em;cursor:pointer;
+}
+.hv-done-close:hover{border-color:var(--hv-navy);background:var(--hv-gold-soft)}
+.hv-done.is-fallback .hv-done-ic{background:var(--hv-gold-soft);border-color:var(--hv-gold);color:var(--hv-gold-ink);box-shadow:0 0 0 4px rgba(169,130,74,.14)}
 .hv-done-call{
   display:flex;align-items:center;justify-content:center;gap:7px;height:48px;margin-top:8px;border-radius:16px;
   border:1px solid var(--hv-navy);background:#fff;color:var(--hv-navy);font-size:15px;font-weight:800;text-decoration:none;
